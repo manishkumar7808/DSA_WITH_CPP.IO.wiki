@@ -1,4 +1,4 @@
-//                               ************ TO CONVERT DECIMAL NUMBER TO BIINARY NUMBER .************
+//             ****** TO CONVERT DECIMAL NUMBER TO BIINARY NUMBER .*******
 
 
 #include<iostream>
@@ -35,7 +35,7 @@ Binary is : 110010
 
 
 
-//                                       **************** TO CONVERT BINARY NUMBER INTO DECIMAL NUMBER****************
+//   *********** TO CONVERT BINARY NUMBER INTO DECIML NUMBER***********
 
 #include<iostream>
 #include<math.h>
