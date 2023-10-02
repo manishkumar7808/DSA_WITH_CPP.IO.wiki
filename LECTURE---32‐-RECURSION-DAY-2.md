@@ -36,3 +36,56 @@ int main(){
 
 5
 32// mean 2^5=32
+
+
+
+                                                   ****************PRINT COUNTING IN RECURSION****************
+
+#include<iostream>
+using namespace std;
+	
+void print (int n){
+	
+	// base case
+	
+	i0){
+		return ;
+	}
+	cout<< n << endl;
+
+	
+	print(n-1);
+}
+
+int main(){
+	int n;
+	cin>> n;
+	cout<< endl;
+	print(n);
+	
+	return 0;
+}
+
+//output
+// enter the nummber
+5    
+
+5
+4
+3
+2
+1
+
+// enter the number
+10
+
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
