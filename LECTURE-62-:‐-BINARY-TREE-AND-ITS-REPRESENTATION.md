@@ -162,6 +162,7 @@ Enter the data:
 Enter data for the right subtree of 5:
 Enter the data:
 Level Order Traversal: 1 3 5 7 11 17
+// output of INORDER, PREORDER and POSTORDER in tree 
 
  inorder traversal is 7 3 11 1 17 5
  preorder traversal is 1 3 7 11 5 17
